@@ -1,0 +1,8 @@
+requests
+numpy
+pandas
+matplotlib
+pydantic
+pymilvus
+python-dotenv
+ipykernel
