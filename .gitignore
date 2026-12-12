@@ -3,3 +3,6 @@ __pycache__/
 .ipynb_checkpoints/
 .venv/
 volumes/
+.DS_Store
+episodes.jsonl
+facts.json
